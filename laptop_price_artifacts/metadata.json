@@ -1,0 +1,65 @@
+{
+  "selected_model": "Random Forest",
+  "baseline_test_leader": "XGBoost",
+  "selection_metric": "training group-CV RMSE",
+  "best_params": {
+    "regressor__max_depth": 16,
+    "regressor__min_samples_leaf": 1,
+    "regressor__n_estimators": 100
+  },
+  "train_rows": 983,
+  "test_rows": 242,
+  "cv_rmse": 16450.641627811172,
+  "test_metrics": {
+    "MAE": 9954.904149579395,
+    "MSE": 231947343.93176833,
+    "RMSE": 15229.817593515962,
+    "R2": 0.8496983446091215
+  },
+  "currency": "unspecified; original dataset units",
+  "raw_columns": [
+    "Company",
+    "TypeName",
+    "Inches",
+    "ScreenResolution",
+    "Cpu",
+    "Ram",
+    "Memory",
+    "Gpu",
+    "OpSys",
+    "Weight"
+  ],
+  "input_columns": [
+    "Company",
+    "TypeName",
+    "Inches",
+    "Ram",
+    "OpSys",
+    "Weight",
+    "Screen_Width",
+    "Screen_Height",
+    "IPS",
+    "Touchscreen",
+    "PPI",
+    "Cpu_Brand",
+    "Cpu_Series",
+    "Cpu_GHz",
+    "Cpu_Model",
+    "Gpu_Brand",
+    "Gpu_Model",
+    "OS_Family",
+    "SSD_GB",
+    "HDD_GB",
+    "Flash_GB",
+    "Hybrid_GB"
+  ],
+  "scaled_numeric": false,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1"
+  }
+}

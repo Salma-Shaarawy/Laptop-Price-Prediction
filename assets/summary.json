@@ -1,0 +1,10 @@
+{
+  "original_rows": 1303,
+  "clean_rows": 1225,
+  "features": 22,
+  "brands": 19,
+  "median_price": 52693.92,
+  "mean_price": 60531.71115232653,
+  "min_price": 9270.72,
+  "max_price": 324954.72
+}
